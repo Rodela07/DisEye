@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SDRM v4.0 Live Command Dashboard</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:#0b0f17;color:#e5e7eb;padding:28px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto}
+.hdr{border:1px solid #3b2a1a;background:linear-gradient(135deg,#141923,#1c1610);padding:24px 28px;border-radius:12px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.hdr h1{font-size:22px;color:#ffffff;letter-spacing:.5px}
+.hdr .sub{color:#f59e0b;font-size:13px;margin-top:4px}
+.stamp{font-size:12px;color:#9ca3af;background:#111827;padding:8px 12px;border-radius:8px;border:1px solid #1f2937}
+.alert{background:#231214;border:1px solid #7f1d1d;color:#fbbf24;padding:12px 18px;border-radius:10px;margin-bottom:20px;font-size:14px}
+.alert b{color:#f87171;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin-bottom:22px}
+.card{background:#121826;border:1px solid #1f2937;border-radius:10px;padding:16px}
+.card .lbl{font-size:12px;color:#9ca3af;text-transform:uppercase;letter-spacing:.6px}
+.card .val{font-size:28px;font-weight:700;color:#ffffff;margin-top:6px}
+.card.amber .val{color:#f59e0b}.card.red .val{color:#f87171}.card.green .val{color:#4ade80}
+.sec{background:#121826;border:1px solid #1f2937;border-radius:12px;padding:20px;margin-bottom:20px}
+.sec h2{font-size:15px;color:#f59e0b;margin-bottom:14px;text-transform:uppercase;letter-spacing:.8px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #1f2937}
+th{color:#9ca3af;font-weight:600;font-size:12px;text-transform:uppercase}
+.bar-bg{background:#1f2937;height:9px;border-radius:6px;overflow:hidden;min-width:110px}
+.bar-fill{height:100%;background:#4ade80;border-radius:6px}
+.bar-warn{background:#f59e0b}.bar-crit{background:#f87171}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600}
+.p-ok{background:#052e16;color:#4ade80}.p-warn{background:#451a03;color:#fbbf24}.p-red{background:#450a0a;color:#f87171}
+.ftr{text-align:center;color:#6b7280;font-size:12px;margin-top:10px}
+</style></head><body><div class="wrap">
+<div class="hdr"><div><h1>SMART DISASTER &amp; RESCUE MANAGEMENT (SDRM v4.0)</h1><div class="sub">Central Command Live Visual Report &nbsp;|&nbsp; DisEye AI Integrated</div></div><div class="stamp">Generated: 2026-12-14 15:12:03</div></div>
+<div class="alert"><b>[CENTRAL ALERT]</b> Stay Safe</div>
+<div class="grid">
+  <div class="card amber"><div class="lbl">Total Incidents</div><div class="val">11</div></div>
+  <div class="card"><div class="lbl">Active Cases</div><div class="val">10</div></div>
+  <div class="card red"><div class="lbl">High-Risk Active</div><div class="val">7</div></div>
+  <div class="card green"><div class="lbl">Resolution Rate</div><div class="val">9%</div></div>
+  <div class="card"><div class="lbl">Shelter Load</div><div class="val">62%</div></div>
+  <div class="card amber"><div class="lbl">Dynamic Modules</div><div class="val">3</div></div>
+</div>
+<div class="sec"><h2>Active Disaster Modules Breakdown</h2><table><thead><tr><th>Module</th><th>Category</th><th>Total</th><th>Active</th><th>High Risk</th><th>Resolution</th></tr></thead><tbody>
+<tr><td><b>Flood Management</b></td><td>Natural / Hydrological</td><td>11</td><td>10</td><td>7</td><td><div class="bar-bg"><div class="bar-fill" style="width:9%"></div></div> 9%</td></tr>
+<tr><td><b>Cyclone</b></td><td>Natural / Coastal Disaster</td><td>0</td><td>0</td><td>0</td><td><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div> 100%</td></tr>
+<tr><td><b>Corona Virus</b></td><td>Health / Biological Pandemic</td><td>0</td><td>0</td><td>0</td><td><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div> 100%</td></tr>
+<tr><td><b>Earthquake</b></td><td>Natural / Weather Disaster</td><td>0</td><td>0</td><td>0</td><td><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div> 100%</td></tr>
+</tbody></table></div>
+<div class="sec"><h2>Flood Shelter Live Occupancy</h2><table><thead><tr><th>Shelter Name</th><th>Location</th><th>Occupancy</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Sylhet Govt High School Shelter</b></td><td>Mirabazar Sylhet</td><td>180 / 500 <div class="bar-bg"><div class="bar-fill" style="width:36%"></div></div></td><td><span class="pill p-ok">Available</span></td></tr>
+<tr><td><b>Sunamganj Sadar Cyclone Shelter</b></td><td>Sadar Hospital Road Sunamganj</td><td>310 / 350 <div class="bar-bg"><div class="bar-fill bar-warn" style="width:88%"></div></div></td><td><span class="pill p-warn">Limited</span></td></tr>
+<tr><td><b>Feni Central Flood Relief Center</b></td><td>Station Road Feni</td><td>400 / 400 <div class="bar-bg"><div class="bar-fill bar-crit" style="width:100%"></div></div></td><td><span class="pill p-red">Full</span></td></tr>
+<tr><td><b>Kurigram Collectorate Shelter</b></td><td>Chilmari Road Kurigram</td><td>165 / 450 <div class="bar-bg"><div class="bar-fill" style="width:36%"></div></div></td><td><span class="pill p-ok">Available</span></td></tr>
+<tr><td><b>Cumilla Victoria College Relief Camp</b></td><td>Kandirpar Cumilla</td><td>470 / 600 <div class="bar-bg"><div class="bar-fill bar-warn" style="width:78%"></div></div></td><td><span class="pill p-warn">Limited</span></td></tr>
+<tr><td><b>Khulna Polder-32 Emergency Center</b></td><td>Dacope Upazila Khulna</td><td>95 / 300 <div class="bar-bg"><div class="bar-fill" style="width:31%"></div></div></td><td><span class="pill p-ok">Available</span></td></tr>
+</tbody></table></div>
+<div class="sec"><h2>Recent System Audit Activity</h2><table><thead><tr><th>Timestamp</th><th>Actor</th><th>Action</th></tr></thead><tbody>
+<tr><td>2026-12-14 15:11:35</td><td><b>DisEye DeadManSwitch</b></td><td>Auto-Dispatched CRITICAL Priority-1 SOS</td></tr>
+<tr><td>2026-12-07 12:45:17</td><td><b>admin</b></td><td>Logged into SDRM</td></tr>
+<tr><td>2026-12-07 12:45:13</td><td><b>Rodela</b></td><td>Logged out</td></tr>
+<tr><td>2026-12-07 12:43:41</td><td><b>Rodela</b></td><td>Logged into SDRM</td></tr>
+<tr><td>2026-12-07 12:43:00</td><td><b>Faisal</b></td><td>[CAMPAIGN] Booked-Paid-Campaign - Charity Acoustic Night for Sylhet Relief</td></tr>
+<tr><td>2026-12-07 12:28:52</td><td><b>Rodela</b></td><td>Logged into SDRM</td></tr>
+<tr><td>2026-12-07 12:26:45</td><td><b>DisEye DeadManSwitch</b></td><td>Auto-Dispatched CRITICAL Priority-1 SOS</td></tr>
+<tr><td>2026-12-07 12:20:40</td><td><b>Rodela</b></td><td>Logged out</td></tr>
+</tbody></table></div>
+<div class="ftr">SDRM v4.0 Unified Command Report &bull; Missing Persons Open: 0 &bull; Call Center Open: 2 &bull; Active Volunteers: 2</div>
+</div></body></html>

@@ -1,0 +1,7 @@
+.git-backup/
+*.exe
+*.dll
+*.o
+*.zip
+*.rar
+*.gguf
